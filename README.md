@@ -12,6 +12,28 @@ npm run dev    # http://localhost:4321
 npm run build  # outputs to dist/
 ```
 
+## Run locally with Docker
+
+The `Dockerfile` builds the Astro site and serves `dist/` with nginx.
+It overrides the GitHub Pages `base` (`--base /`) so the local site
+serves at the domain root.
+
+```bash
+docker compose up -d --build   # build + start (detached)
+curl -I http://127.0.0.1:8080/ # expect HTTP 200
+docker compose logs -f         # follow logs
+docker compose down            # stop and remove the container
+```
+
+- Compose maps `127.0.0.1:8080` (host) → `80` (nginx in container).
+  Loopback only by default; change the bind in `docker-compose.yml` to
+  expose it on the LAN.
+- Limits in compose: `cpus: "0.5"`, `mem_limit: 256m`,
+  `restart: unless-stopped`.
+- Rebuild after content changes: `docker compose up -d --build`.
+- Quick check without compose: `docker build -t toub-es:local . &&
+  docker run --rm -p 127.0.0.1:8080:80 toub-es:local`
+
 ## Deploy
 
 Push to `main` triggers `.github/workflows/deploy.yml` (GitHub Actions → Pages).
