@@ -1,0 +1,10 @@
+services:
+  toub-es:
+    build: .
+    image: toub-es:local
+    container_name: toub-es
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"
+    cpus: "0.5"
+    mem_limit: 256m
