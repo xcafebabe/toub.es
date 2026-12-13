@@ -9,7 +9,7 @@
     <title>Luis Toubes · Senior Frontend Engineer</title>
     <meta
       name="description"
-      content="Senior Frontend Engineer based in Barcelona (Remote EU). 20+ years modernising React, Next.js, and TypeScript apps without starting from scratch."
+      content="Senior Frontend Engineer based in Barcelona (Remote EU). 20+ years building and modernising web applications with React, Next.js, TypeScript and Node.js."
     />
     <link rel="canonical" href="https://toub.es/" />
     <meta property="og:type" content="website" />
@@ -19,7 +19,7 @@
     />
     <meta
       property="og:description"
-      content="20+ years modernising React, Next.js, and TypeScript apps without starting from scratch. Pragmatic architecture, automated testing, and CI/CD release gates for predictable, low-risk deployments."
+      content="Senior Frontend Engineer with 20+ years of experience building and modernising web applications while keeping production stable. Maintainable code, end-to-end testing and reliable CI/CD."
     />
     <meta property="og:url" content="https://toub.es/" />
     <meta name="theme-color" content="#FAF7F0" />
@@ -390,7 +390,46 @@
       }
 
       .node.earlier h3 {
-        font-size: 17px;
+        font-size: 18px;
+      }
+
+      .timeline-toggle-wrap {
+        position: relative;
+        padding: 12px 0 8px;
+      }
+
+      .timeline-toggle-wrap::before {
+        content: "";
+        position: absolute;
+        left: calc(var(--track-x) - var(--gutter));
+        top: 50%;
+        width: 10px;
+        height: 10px;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+        background: var(--paper);
+        border: 2px solid var(--olive);
+        box-sizing: border-box;
+      }
+
+      .timeline-toggle {
+        font-size: 13.5px;
+      }
+
+      .timeline-toggle .btn-icon {
+        transition: transform 0.2s ease;
+      }
+
+      .timeline-toggle[aria-expanded="true"] .btn-icon {
+        transform: rotate(180deg);
+      }
+
+      .earlier-group[hidden] {
+        display: none;
+      }
+
+      .earlier-group {
+        padding-top: 4px;
       }
 
       /* ---------- Footer ---------- */
@@ -442,7 +481,8 @@
           padding: 0;
         }
 
-        .skip-link {
+        .skip-link,
+        .timeline-toggle-wrap {
           display: none;
         }
 
@@ -475,9 +515,10 @@
         <h1 class="hero-name">Luis Toubes</h1>
         <p class="hero-role">Senior Frontend Engineer</p>
         <p class="hero-lede">
-          20+ years modernising React, Next.js, and TypeScript apps without
-          starting from scratch. Pragmatic architecture, automated testing, and
-          CI/CD release gates for predictable, low-risk deployments.
+          20+ years building and modernising web applications while keeping
+          production stable. Focused on maintainable code, end-to-end testing
+          and reliable CI/CD with React, Next.js, TypeScript and Node.js. Most
+          recently frontend technical lead on Gartner Digital Markets.
         </p>
 
         <div class="contact-row">
@@ -625,6 +666,7 @@
           <li>React</li>
           <li>Next.js</li>
           <li>TypeScript</li>
+          <li>Node.js</li>
           <li>Storybook</li>
           <li>Cypress</li>
           <li>Playwright</li>
@@ -642,18 +684,19 @@
             <li>
               <strong>Trade-offs before code:</strong> choosing the simplest
               path that solves the user problem, keeping large React, Next.js
-              and TypeScript applications simple as they scale.
+              and TypeScript applications maintainable as they scale.
             </li>
             <li>
               <strong>Speed with a safety net:</strong> verification where risk
-              lives through CI release gates, Core Web Vitals monitoring and
-              progressive rollouts. Shipping stays boring.
+              lives through CI release gates, automated integration and visual
+              testing, Core Web Vitals monitoring and progressive rollouts.
+              Shipping stays boring.
             </li>
             <li>
               <strong>Senior judgment, hands-on:</strong> architectural reviews,
-              mentoring and knowing which corners not to cut. Perspective from
-              leading teams in Munich and Barcelona, focused on product delivery
-              rather than people management.
+              code standards and mentoring across product teams. Perspective
+              from leading engineers in Munich and Barcelona, focused on product
+              delivery rather than people management.
             </li>
           </ul>
         </section>
@@ -670,15 +713,18 @@
             ></div>
 
             <article class="node">
-              <p class="when">2026 · BARCELONA</p>
+              <p class="when">JAN 2026 – PRESENT · BARCELONA</p>
               <h3>
                 <span class="role">Independent platform &amp; AI tooling</span>{" "}
                 <span class="company">· Career break</span>
               </h3>
-              <p>
-                Building AI-assisted developer workflows, automation pipelines
-                and containerised self-hosted services.
-              </p>
+              <ul>
+                <li>
+                  Building AI-assisted developer workflows and automation
+                  pipelines, and running containerised, self-hosted services on
+                  my own infrastructure.
+                </li>
+              </ul>
             </article>
 
             <article class="node">
@@ -689,19 +735,23 @@
               </h3>
               <ul>
                 <li>
-                  Led technical ownership of the Central Review Form, Gartner's
-                  core B2B software-review submission flow. Shipped features
-                  safely with Product and Design through feature flags and A/B
-                  tests in LaunchDarkly.
+                  Provided frontend technical leadership on Gartner Digital
+                  Markets, focusing on the Central Review Form and fast product
+                  iteration with Design and Product.
                 </li>
                 <li>
-                  Guided frontend engineering standards, code reviews and direct
-                  mentoring across the Barcelona Reviews team, raising code
-                  quality and release reliability.
+                  Maintained and evolved the Central Review Form, the core B2B
+                  software-review submission flow built with React, Next.js,
+                  TypeScript and React Hook Form.
                 </li>
                 <li>
-                  Built real-user analytics dashboards with FullStory and GA4 to
-                  drive data-informed product decisions.
+                  Worked closely with Product and Design to iterate quickly and
+                  validate user-facing changes behind LaunchDarkly feature flags
+                  and A/B tests, backed by FullStory and GA4 analytics.
+                </li>
+                <li>
+                  Supported the engineering manager on technical delivery,
+                  frontend code reviews and mentoring across the team.
                 </li>
               </ul>
             </article>
@@ -714,23 +764,37 @@
               </h3>
               <ul>
                 <li>
-                  Early engineer helping grow the Barcelona Reviews team from
-                  zero. Drove the Reviews 2.0 modernisation from AWS Lambda and
-                  DynamoDB to React, Next.js, TypeScript and Node.js, with
-                  MongoDB and an event-driven architecture.
+                  Worked across two teams on Gartner Digital Markets, from
+                  modernising legacy Bootstrap pages and custom CSS to shipping a
+                  multi-language, token-driven React platform at scale.
                 </li>
                 <li>
-                  Built and maintained a shared Storybook component library used
-                  by 50+ developers across projects.
+                  Core engineer on the Reviews 2.0 migration from AWS Lambda to
+                  Next.js, TypeScript, Node.js and MongoDB on a platform
+                  receiving ~2,000 reviews per day, including migrating parts of
+                  the codebase from JavaScript to TypeScript.
                 </li>
                 <li>
-                  Improved web performance by integrating Core Web Vitals
-                  monitoring and optimising application load times.
+                  Helped a team with no prior React experience migrate legacy
+                  Bootstrap pages and custom CSS to reusable React components
+                  and styled-components.
                 </li>
                 <li>
-                  Implemented CI/CD release gates and automated test coverage
-                  with Cypress, Playwright and Percy, reducing development
-                  cycles.
+                  Collaborated on and maintained a design-token component
+                  library built with Amazon's Style Dictionary,
+                  styled-components and Storybook, driving adoption across 50+
+                  developers.
+                </li>
+                <li>
+                  Maintained multi-language support with React i18n (including
+                  Japanese), automating translation key sync with external
+                  translators through Crowdin in CI.
+                </li>
+                <li>
+                  Improved web performance with Core Web Vitals monitoring and
+                  load-time optimisation, while championing CI/CD and automated
+                  testing (Cypress, Playwright, Percy) to cut deployment times
+                  from minutes to seconds.
                 </li>
               </ul>
             </article>
@@ -743,9 +807,10 @@
               </h3>
               <ul>
                 <li>
-                  Built an isomorphic marketplace application for the new
-                  residential construction sector with React, Node.js, Docker
-                  and Elasticsearch, taking a frontend-first approach.
+                  Built a server-side rendered marketplace for new residential
+                  construction connecting investors and developers, using React,
+                  SUI Components, Node.js, Docker and Elasticsearch with a
+                  frontend-first approach.
                 </li>
               </ul>
             </article>
@@ -758,36 +823,191 @@
               </h3>
               <ul>
                 <li>
-                  Containerised a monolithic web system with Docker, built a
-                  Node.js / MQTT backend platform and introduced a CI/CD
-                  workflow with GitLab.
+                  Containerised a monolithic PHP, JavaScript and MariaDB web
+                  system with Docker, built a Node.js, Feathers.js and MQTT
+                  backend platform for global device networks, and introduced
+                  CI/CD with GitLab.
                 </li>
               </ul>
             </article>
 
-            <article class="node">
-              <p class="when">2014 – 2017 · MUNICH</p>
-              <h3>
-                <span class="role">Lead Software Engineer</span>{" "}
-                <span class="company">· Inopus GmbH</span>
-              </h3>
-              <ul>
-                <li>
-                  Led an agile team of 5 developers, coaching and mentoring the
-                  team and setting internal engineering standards.
-                </li>
-              </ul>
-            </article>
+            <div class="timeline-toggle-wrap">
+              <button
+                type="button"
+                class="btn btn-ghost timeline-toggle"
+                id="earlier-toggle"
+                aria-expanded="false"
+                aria-controls="earlier-experience"
+              >
+                <span class="btn-label">
+                  Show earlier experience (2002 – 2017)
+                </span>
+                <svg
+                  class="btn-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+            </div>
 
-            <article class="node earlier">
-              <p class="when">2002 – 2013 · CARACAS · BARCELONA · MUNICH</p>
-              <h3>Earlier experience</h3>
-              <p>
-                Frontend, Java and Drupal engineering roles at companies
-                including Sun Microsystems and atSistemas, working on
-                established production systems.
-              </p>
-            </article>
+            <div class="earlier-group" id="earlier-experience" hidden>
+              <article class="node earlier">
+                <p class="when">AUG 2017 – JAN 2018 · BARCELONA</p>
+                <h3>
+                  <span class="role">Senior Frontend Developer</span>{" "}
+                  <span class="company">· Konstru</span>
+                </h3>
+                <ul>
+                  <li>
+                    Built and optimised features on the Konstru web platform with
+                    AngularJS, adding integration test coverage with Karma, Mocha,
+                    Chai and Protractor.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="node earlier">
+                <p class="when">AUG 2016 – DEC 2017 · BARCELONA · REMOTE</p>
+                <h3>
+                  <span class="role">Lead Software Engineer</span>{" "}
+                  <span class="company">· TaxRatio.com</span>
+                </h3>
+                <ul>
+                  <li>
+                    Built a cross-platform hybrid web app for a German tax
+                    calculator using AngularJS, Material Design and Cordova,
+                    coordinating a remote team of web developers.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="node earlier">
+                <p class="when">MAR – JUN 2017 · BARCELONA · REMOTE</p>
+                <h3>
+                  <span class="role">Senior Web Developer</span>{" "}
+                  <span class="company">· OnMints</span>
+                </h3>
+                <ul>
+                  <li>
+                    Redesigned deployment workflows with Docker images, Plesk and
+                    Git CI, and maintained customised Drupal 7 modules.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="node earlier">
+                <p class="when">MAY 2014 – JAN 2017 · MUNICH</p>
+                <h3>
+                  <span class="role">Lead Software Engineer</span>{" "}
+                  <span class="company">· Inopus GmbH</span>
+                </h3>
+                <ul>
+                  <li>
+                    Led an agile team of 5 developers building full-stack
+                    applications with AngularJS, jQuery, Spring, EJB 3, JPA2 and
+                    PostgreSQL.
+                  </li>
+                  <li>
+                    Translated product requirements into prioritised user
+                    stories with the Product Owner and stakeholders, while
+                    mentoring engineers and setting internal engineering
+                    standards.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="node earlier">
+                <p class="when">APR 2011 – APR 2013 · MUNICH</p>
+                <h3>
+                  <span class="role">Software Engineer</span>{" "}
+                  <span class="company">· SC Media Group GmbH &amp; Co.</span>
+                </h3>
+                <ul>
+                  <li>
+                    Developed and deployed websites with Drupal 7 and JBoss Seam,
+                    built a jQuery Mobile and PhoneGap prototype, and introduced
+                    issue-tracking standards for support and maintenance.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="node earlier">
+                <p class="when">JUL 2010 – MAR 2011 · BARCELONA</p>
+                <h3>
+                  <span class="role">Drupal Software Engineer</span>{" "}
+                  <span class="company">· atSistemas</span>
+                </h3>
+                <ul>
+                  <li>
+                    Designed and built a PHP, Drupal and Drush migration tool to
+                    move legacy content into Drupal 6.x.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="node earlier">
+                <p class="when">JAN – JUL 2010 · BARCELONA</p>
+                <h3>
+                  <span class="role">Software Engineer</span>{" "}
+                  <span class="company">· openTrends</span>
+                </h3>
+                <ul>
+                  <li>Built social networking website features on Liferay 5.x.</li>
+                </ul>
+              </article>
+
+              <article class="node earlier">
+                <p class="when">JUN 2005 – DEC 2009 · BARCELONA</p>
+                <h3>
+                  <span class="role">Java Architect</span>{" "}
+                  <span class="company">· atSistemas</span>
+                </h3>
+                <ul>
+                  <li>
+                    Provided Java architecture, design and development across
+                    enterprise projects, championing Java methodologies and
+                    engineering best practices within the organisation.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="node earlier">
+                <p class="when">DEC 2004 – JUN 2005 · BARCELONA</p>
+                <h3>
+                  <span class="role">Java Developer</span>{" "}
+                  <span class="company">· IN2</span>
+                </h3>
+                <ul>
+                  <li>
+                    Analysed and built Java web applications for marketing and
+                    advertising clients.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="node earlier">
+                <p class="when">JUN 2002 – JUN 2004 · VENEZUELA</p>
+                <h3>
+                  <span class="role">Java Instructor</span>{" "}
+                  <span class="company">· Sun Microsystems</span>
+                </h3>
+                <ul>
+                  <li>
+                    Certified Sun Java Instructor delivering official Java
+                    training courses and pre-sales technical support for Sun
+                    Microsystems products.
+                  </li>
+                </ul>
+              </article>
+            </div>
           </div>
         </section>
       </main>
@@ -859,19 +1079,23 @@
 
         var line = document.getElementById("route-line");
         var bar = document.getElementById("route-progress");
+        var earlierToggle = document.getElementById("earlier-toggle");
+        var earlierGroup = document.getElementById("earlier-experience");
         if (!line || !bar) return;
 
         var nodes = Array.prototype.slice.call(line.querySelectorAll(".node"));
-
-        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-          bar.style.height = "calc(100% - 12px)";
-          nodes.forEach(function (n) {
-            n.classList.add("filled");
-          });
-          return;
-        }
+        var reducedMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
 
         function update() {
+          if (reducedMotion) {
+            bar.style.height = "calc(100% - 12px)";
+            nodes.forEach(function (n) {
+              n.classList.add("filled");
+            });
+            return;
+          }
           var r = line.getBoundingClientRect();
           var vh = window.innerHeight;
           var total = Math.max(1, r.height - 12);
@@ -883,6 +1107,7 @@
           bar.style.height = (seen / total) * 100 + "%";
 
           nodes.forEach(function (n) {
+            if (n.offsetParent === null) return;
             var dotY = n.offsetTop + 22;
             if (seen >= dotY) {
               n.classList.add("filled");
@@ -892,8 +1117,27 @@
           });
         }
 
-        window.addEventListener("scroll", update, { passive: true });
-        window.addEventListener("resize", update);
+        if (earlierToggle && earlierGroup) {
+          var toggleLabel = earlierToggle.querySelector(".btn-label");
+          earlierToggle.addEventListener("click", function () {
+            var expanded =
+              earlierToggle.getAttribute("aria-expanded") === "true";
+            var next = !expanded;
+            earlierToggle.setAttribute("aria-expanded", String(next));
+            earlierGroup.hidden = !next;
+            if (toggleLabel) {
+              toggleLabel.textContent = next
+                ? "Hide earlier experience"
+                : "Show earlier experience (2002 – 2017)";
+            }
+            window.requestAnimationFrame(update);
+          });
+        }
+
+        if (!reducedMotion) {
+          window.addEventListener("scroll", update, { passive: true });
+          window.addEventListener("resize", update);
+        }
         update();
       })();
     </script>

@@ -33,10 +33,6 @@ type, spacing and component patterns.
 - Value proposition: modernise legacy products without a big-bang rewrite;
   tests/CI/automation so deployment is calm. "Even on Fridays" appears
   once, in the hero.
-- 2026 = career break, personal platform & AI tooling projects. Never
-  present it as employment, freelance, or a case study until there is a
-  live link and a real result. Do not mention the electricity course
-  on the public site (plan B, not IT positioning).
 - Location, remote mode and languages live in the hero meta row, not buried
   in a footer.
 
